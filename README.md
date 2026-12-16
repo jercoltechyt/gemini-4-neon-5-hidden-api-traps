@@ -1,5 +1,7 @@
 # Gemini 4 Neon Migration Auditor & Token Economics Toolkit
 
+![Video Thumbnail](assets/thumbnail.png)
+
 A deterministic, zero-dependency offline Python linter and payload validator that catches the **5 hidden API and billing traps** when migrating production applications from Gemini 3 or Gemini 4 Carbon / Argon / Hydrogen to **`gemini-4-neon`**.
 
 > **Note:** API pricing and Artificial Analysis v5.0.1 metrics shown in this repository reflect verified rates and benchmarks as of **November 19, 2026**, and may change over time.
